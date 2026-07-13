@@ -1,0 +1,26 @@
+# GulzarSoft Customer Support RAG System — Requirements
+# ========================================================
+
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+pydantic
+python-dotenv
+
+# LLM / Embeddings (Google Gemini)
+google-generativeai
+
+# Vector Database
+chromadb
+
+# Keyword Search (BM25)
+rank-bm25
+
+# Document Loaders
+pypdf
+
+# FastAPI (REST API)
+fastapi
+uvicorn[standard]
